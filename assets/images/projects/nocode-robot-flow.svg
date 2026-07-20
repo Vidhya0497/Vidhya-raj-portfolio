@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151b2e"/>
+      <stop offset="100%" stop-color="#0a0e1a"/>
+    </linearGradient>
+    <linearGradient id="acc2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg2)"/>
+  <rect x="0" y="0" width="150" height="480" fill="#ffffff08"/>
+  <rect x="24" y="30" width="100" height="16" rx="8" fill="#ffffff1a"/>
+  <rect x="24" y="70" width="100" height="40" rx="10" fill="#3b82f633" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="24" y="120" width="100" height="40" rx="10" fill="#ffffff0d"/>
+  <rect x="24" y="170" width="100" height="40" rx="10" fill="#ffffff0d"/>
+  <rect x="24" y="220" width="100" height="40" rx="10" fill="#ffffff0d"/>
+
+  <g stroke="url(#acc2)" stroke-width="2.5" fill="none">
+    <path d="M230 100 h90"/>
+    <path d="M230 220 h50 v-100 h50"/>
+    <path d="M230 340 h50 v100 h50"/>
+    <path d="M410 100 h90 v120 h30"/>
+    <path d="M410 220 h120"/>
+  </g>
+
+  <g>
+    <rect x="180" y="75" width="120" height="50" rx="12" fill="#ffffff0d" stroke="#3b82f6" stroke-width="1.5"/>
+    <circle cx="204" cy="100" r="6" fill="#3b82f6"/>
+    <text x="222" y="105" font-family="monospace" font-size="13" fill="#dbeafe">Trigger</text>
+
+    <rect x="180" y="195" width="120" height="50" rx="12" fill="#ffffff0d" stroke="#a855f7" stroke-width="1.5"/>
+    <circle cx="204" cy="220" r="6" fill="#a855f7"/>
+    <text x="222" y="225" font-family="monospace" font-size="13" fill="#f3e8ff">Condition</text>
+
+    <rect x="180" y="315" width="120" height="50" rx="12" fill="#ffffff0d" stroke="#22d3ee" stroke-width="1.5"/>
+    <circle cx="204" cy="340" r="6" fill="#22d3ee"/>
+    <text x="222" y="345" font-family="monospace" font-size="13" fill="#cffafe">Delay</text>
+
+    <rect x="360" y="75" width="120" height="50" rx="12" fill="#ffffff0d" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="378" y="105" font-family="monospace" font-size="13" fill="#dbeafe">Action A</text>
+
+    <rect x="480" y="195" width="120" height="50" rx="12" fill="#ffffff0d" stroke="#22c55e" stroke-width="1.5"/>
+    <text x="498" y="225" font-family="monospace" font-size="13" fill="#dcfce7">Execute</text>
+  </g>
+
+  <rect x="500" y="30" width="100" height="24" rx="12" fill="#22c55e2e"/>
+  <text x="520" y="46" font-family="monospace" font-size="11" fill="#4ade80">● Running</text>
+</svg>
